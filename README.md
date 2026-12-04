@@ -53,9 +53,9 @@ Gitea: [git.easys.run](https://git.easys.run)
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#133](https://github.com/CherryHQ/cherry-studio-website/pull/133) in [CherryHQ/cherry-studio-website](https://github.com/CherryHQ/cherry-studio-website)
-2. ❌ Closed PR [#123](https://github.com/CherryHQ/cherry-studio-website/pull/123) in [CherryHQ/cherry-studio-website](https://github.com/CherryHQ/cherry-studio-website)
-3. 🎉 Merged PR [#131](https://github.com/CherryHQ/cherry-studio-website/pull/131) in [CherryHQ/cherry-studio-website](https://github.com/CherryHQ/cherry-studio-website)
-4. 💪 Opened PR [#26363](https://github.com/CherryHQ/cherry-studio/pull/26363) in [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)
-5. 💪 Opened PR [#131](https://github.com/CherryHQ/cherry-studio-website/pull/131) in [CherryHQ/cherry-studio-website](https://github.com/CherryHQ/cherry-studio-website)
+1. 🎉 Merged PR [#26485](https://github.com/CherryHQ/cherry-studio/pull/26485) in [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)
+2. 💪 Opened PR [#26485](https://github.com/CherryHQ/cherry-studio/pull/26485) in [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)
+3. 💪 Opened PR [#26483](https://github.com/CherryHQ/cherry-studio/pull/26483) in [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)
+4. ❗ Opened issue [#26481](https://github.com/CherryHQ/cherry-studio/issues/26481) in [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)
+5. 💪 Opened PR [#133](https://github.com/CherryHQ/cherry-studio-website/pull/133) in [CherryHQ/cherry-studio-website](https://github.com/CherryHQ/cherry-studio-website)
 <!--END_SECTION:activity-->

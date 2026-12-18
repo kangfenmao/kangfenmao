@@ -53,9 +53,9 @@ Gitea: [git.easys.run](https://git.easys.run)
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#175](https://github.com/CherryHQ/cherry-studio-website/pull/175) in [CherryHQ/cherry-studio-website](https://github.com/CherryHQ/cherry-studio-website)
-2. ❌ Closed PR [#142](https://github.com/CherryHQ/cherry-studio-website/pull/142) in [CherryHQ/cherry-studio-website](https://github.com/CherryHQ/cherry-studio-website)
-3. ❌ Closed PR [#141](https://github.com/CherryHQ/cherry-studio-website/pull/141) in [CherryHQ/cherry-studio-website](https://github.com/CherryHQ/cherry-studio-website)
-4. ❌ Closed PR [#140](https://github.com/CherryHQ/cherry-studio-website/pull/140) in [CherryHQ/cherry-studio-website](https://github.com/CherryHQ/cherry-studio-website)
-5. ❌ Closed PR [#113](https://github.com/CherryHQ/cherry-studio-website/pull/113) in [CherryHQ/cherry-studio-website](https://github.com/CherryHQ/cherry-studio-website)
+1. ❌ Closed PR [#175](https://github.com/CherryHQ/cherry-studio-website/pull/175) in [CherryHQ/cherry-studio-website](https://github.com/CherryHQ/cherry-studio-website)
+2. 💪 Opened PR [#175](https://github.com/CherryHQ/cherry-studio-website/pull/175) in [CherryHQ/cherry-studio-website](https://github.com/CherryHQ/cherry-studio-website)
+3. ❌ Closed PR [#142](https://github.com/CherryHQ/cherry-studio-website/pull/142) in [CherryHQ/cherry-studio-website](https://github.com/CherryHQ/cherry-studio-website)
+4. ❌ Closed PR [#141](https://github.com/CherryHQ/cherry-studio-website/pull/141) in [CherryHQ/cherry-studio-website](https://github.com/CherryHQ/cherry-studio-website)
+5. ❌ Closed PR [#140](https://github.com/CherryHQ/cherry-studio-website/pull/140) in [CherryHQ/cherry-studio-website](https://github.com/CherryHQ/cherry-studio-website)
 <!--END_SECTION:activity-->

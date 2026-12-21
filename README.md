@@ -53,9 +53,9 @@ Gitea: [git.easys.run](https://git.easys.run)
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#27233](https://github.com/CherryHQ/cherry-studio/issues/27233) in [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)
-2. 🎉 Merged PR [#29082](https://github.com/CherryHQ/cherry-studio/pull/29082) in [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)
-3. 💪 Opened PR [#29082](https://github.com/CherryHQ/cherry-studio/pull/29082) in [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)
-4. 🎉 Merged PR [#181](https://github.com/CherryHQ/cherry-studio-website/pull/181) in [CherryHQ/cherry-studio-website](https://github.com/CherryHQ/cherry-studio-website)
-5. 💪 Opened PR [#181](https://github.com/CherryHQ/cherry-studio-website/pull/181) in [CherryHQ/cherry-studio-website](https://github.com/CherryHQ/cherry-studio-website)
+1. 🗣 Commented on [#22865](https://github.com/CherryHQ/cherry-studio/issues/22865#issuecomment-7901075733) in [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)
+2. 🗣 Commented on [#228497](https://github.com/openclaw/openclaw/issues/228497#issuecomment-7901075344) in [openclaw/openclaw](https://github.com/openclaw/openclaw)
+3. ❗ Opened issue [#229223](https://github.com/openclaw/openclaw/issues/229223) in [openclaw/openclaw](https://github.com/openclaw/openclaw)
+4. ❗ Opened issue [#29284](https://github.com/CherryHQ/cherry-studio/issues/29284) in [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)
+5. 🔒 Closed issue [#27233](https://github.com/CherryHQ/cherry-studio/issues/27233) in [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)
 <!--END_SECTION:activity-->
